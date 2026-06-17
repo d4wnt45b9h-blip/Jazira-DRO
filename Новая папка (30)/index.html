@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+    
+<style>
+.menu{
+    position:fixed;
+    top:20px;
+    left:20px;
+    font-size:30px;
+    color:white;
+    cursor:pointer;
+    z-index:999;
+}
+
+.menu-content{
+    display:none;
+    position:absolute;
+    top:40px;
+    left:0;
+    background:white;
+    border-radius:15px;
+    min-width:180px;
+    overflow:hidden;
+}
+
+.menu-content a{
+    display:block;
+    padding:12px;
+    text-decoration:none;
+    color:#ff4d8d;
+}
+
+.menu:hover .menu-content{
+    display:block;
+}
+</style>
+
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для Жазиры ❤️</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffb199);
+background-size:400% 400%;
+animation:bg 8s infinite;
+font-family:sans-serif;
+overflow:hidden;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.card{
+text-align:center;
+color:white;
+}
+
+h1{
+font-size:55px;
+}
+
+p{
+font-size:22px;
+}
+
+button{
+padding:15px 40px;
+border:none;
+border-radius:50px;
+font-size:20px;
+cursor:pointer;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+    <div class="menu">
+    ☰
+    <div class="menu-content">
+        <a href="index.html">🏠 Главная</a>
+        <a href="cake.html">🎂 Торт</a>
+        <a href="final.html">❤️ Поздравление</a>
+    </div>
+</div>
+
+<div class="card">
+<h1>🎉 С Днём Рождения Жазира 🎉</h1>
+<p>У меня есть кое-что для тебя ❤️</p>
+
+<button onclick="location.href='final.html'">
+Открыть ✨
+</button>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <style>
+.menu{
+    position:fixed;
+    top:20px;
+    left:20px;
+    font-size:30px;
+    color:white;
+    cursor:pointer;
+    z-index:999;
+}
+
+.menu-content{
+    display:none;
+    position:absolute;
+    top:40px;
+    left:0;
+    background:white;
+    border-radius:15px;
+    min-width:180px;
+    overflow:hidden;
+}
+
+.menu-content a{
+    display:block;
+    padding:12px;
+    text-decoration:none;
+    color:#ff4d8d;
+}
+
+.menu:hover .menu-content{
+    display:block;
+}
+</style>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>С Днём Рождения ❤️</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    background:linear-gradient(135deg,#ffb3c6,#ffd6e0);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial,sans-serif;
+}
+
+.message{
+    text-align:center;
+    color:white;
+    max-width:800px;
+    padding:20px;
+}
+
+h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:24px;
+    line-height:1.8;
+}
+
+.open-btn{
+    position:fixed;
+    bottom:40px;
+    left:50%;
+    transform:translateX(-50%);
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:#ff4d8d;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+     <div class="menu">
+    ☰
+    <div class="menu-content">
+        <a href="index.html">🏠 Главная</a>
+        <a href="cake.html">🎂 Торт</a>
+        <a href="final.html">❤️ Поздравление</a>
+    </div>
+</div>
+
+<div class="message">
+<h1>❤️ С Днём Рождения ❤️</h1>
+
+<p>
+Жазира<br><br>
+Барлық армандарың орындала берсін<br>
+
+Әр күнің саған бақыт пен қуаныш сыйласын<br>
+
+Жаныңда әрдайым жақсы көретін адамдарың болсын<br><br>
+
+Барлық бірге өткізген сәттер мен естеліктер үшін рахмет ❤️❤️
+</p>
+
+</div>
+
+<button class="open-btn" onclick="location.href='cake.html'">
+🎁 Открыть сюрприз
+</button>
+
+</body>
+</html>
